@@ -1,18 +1,23 @@
-# 💫 About Me:
-🛠️ Actualmente trabajando en: bots de Discord, paneles backend y herramientas para hosting.<br>🌱 Estoy aprendiendo: Java y desarrollo backend avanzado.<br>💬 Pregúntame sobre: PHP, HTML/CSS, JS, C++, bases de datos y bots de Discord.<br>⚡ Dato curioso: Muchas de mis ideas empezaron como proyectos personales… y terminaron convirtiéndose en proyectos para comunidades.
+# Rafael Guevara · Guevara53
 
+Estudiante de **Computer Science in Information System**. Desarrollo aplicaciones de escritorio, servicios backend y herramientas para streamers y comunidades en línea.
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.gg/UZyKcCX6ZD) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/rguevara53) 
+## Proyecto destacado
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=rguevara53&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=rguevara53&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=rguevara53&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+### [VeraStreamChat](https://github.com/RGuevara53/VeraStreamChat)
 
----
-[![](https://visitcount.itsvg.in/api?id=rguevara53&icon=2&color=6)](https://visitcount.itsvg.in)
+Aplicación de escritorio para Windows que reúne chats de streaming en una sola interfaz. Permite crear overlays personalizables para OBS y ajustar su tipografía, opacidad y animaciones según el estilo de cada transmisión.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Tecnologías principales
+
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+También trabajo con **Node.js** para bots y APIs, **Fabric** para mods de Minecraft y **Nginx** para desplegar aplicaciones web.
+
+## Comunidad y streaming
+
+[Discord de Verakai](https://discord.gg/DpZEqbmpxH) · [Twitch · rguevara53](https://twitch.tv/rguevara53)
